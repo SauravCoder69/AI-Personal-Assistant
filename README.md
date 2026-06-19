@@ -1,5 +1,8 @@
 # 🤖 Personal AI Assistant
 
+## Live Demo
+https://ai-personal-assistant-j4cw.onrender.com/
+
 An AI-powered web application built with Flask and Groq API that can answer user questions and summarize emails in real time.
 
 ## 🚀 Features
